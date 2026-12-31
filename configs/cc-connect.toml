@@ -3,6 +3,11 @@ language = "en"
 [[projects]]
 name = "${BOT_NAME}"
 
+[projects.display]
+mode = "compact"
+reply_footer = false
+show_context_indicator = false
+
 [projects.agent]
 type = "claudecode"
 
