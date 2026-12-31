@@ -1,0 +1,21 @@
+language = "en"
+
+[[projects]]
+name = "${BOT_NAME}"
+
+[projects.agent]
+type = "claudecode"
+
+[projects.agent.options]
+work_dir = "/path/to/your/projects"
+mode = "default"
+append_system_prompt = "You are ${MATRIX_BOT_USER_ID} in a Matrix chat. You only receive messages that mention you. When you need earlier context, read recent room messages with the matrix tools. Reply normally; your answer is posted for you, so don't also send it with the matrix tools."
+
+[[projects.platforms]]
+type = "matrix"
+
+[projects.platforms.options]
+homeserver = "http://127.0.0.1:8008"
+access_token = "${MATRIX_ACCESS_TOKEN}"
+allow_from = "${MATRIX_ALLOW_FROM}"
+share_session_in_channel = true
